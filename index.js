@@ -108,7 +108,7 @@ async function fastifyRoutesStats (fastify, opts) {
 }
 
 module.exports = fp(fastifyRoutesStats, {
-  fastify: '5.x',
+  fastify: '6.x',
   name: '@fastify/routes-stats'
 })
 module.exports.default = fastifyRoutesStats
